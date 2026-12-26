@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171614"/>
+      <stop offset="100%" stop-color="#25201b"/>
+    </linearGradient>
+    <linearGradient id="gold4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e5cc"/>
+      <stop offset="100%" stop-color="#9a7b56"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg4)"/>
+  <circle cx="320" cy="340" r="210" stroke="url(#gold4)" stroke-width="1.2" opacity="0.55"/>
+  <path d="M320 140 C405 140 465 205 465 295 C465 370 422 426 378 465 L395 625 L245 625 L262 465 C218 426 175 370 175 295 C175 205 235 140 320 140 Z" fill="#2f2a25" stroke="#d9c3a5" stroke-width="1.2"/>
+  <path d="M225 320 Q290 275 340 310 T455 295 L455 410 Q370 385 305 420 T185 385 Z" fill="#e9dcc7" opacity="0.22"/>
+  <path d="M365 225 A34 34 0 1 0 365 292 A26 26 0 1 1 365 225 Z" fill="#e8cfa6"/>
+  <circle cx="255" cy="240" r="3" fill="#f3f0ea"/>
+  <circle cx="285" cy="215" r="2" fill="#f3f0ea" opacity="0.7"/>
+  <circle cx="408" cy="348" r="2.5" fill="#f3f0ea" opacity="0.8"/>
+  <line x1="120" y1="625" x2="520" y2="625" stroke="#9a7b56" stroke-width="1" opacity="0.6"/>
+</svg>

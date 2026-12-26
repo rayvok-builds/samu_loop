@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f2023"/>
+      <stop offset="48%" stop-color="#5a4536"/>
+      <stop offset="72%" stop-color="#c98b55"/>
+      <stop offset="100%" stop-color="#1c1916"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky5)"/>
+  <circle cx="480" cy="285" r="78" fill="#f4dfc2" opacity="0.9"/>
+  <path d="M0 305 Q170 250 350 295 T720 275 Q850 255 960 285 L960 365 L0 365 Z" fill="#2c241e"/>
+  <rect x="0" y="340" width="960" height="200" fill="#181614"/>
+  <g stroke="#e8b882" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <line x1="395" y1="362" x2="565" y2="362"/>
+    <line x1="420" y1="386" x2="540" y2="386"/>
+    <line x1="445" y1="412" x2="515" y2="412"/>
+    <line x1="462" y1="440" x2="498" y2="440"/>
+  </g>
+  <path d="M0 430 Q240 400 480 430 T960 420" stroke="#f3f0ea" stroke-width="1" opacity="0.16"/>
+  <path d="M0 475 Q240 450 480 475 T960 468" stroke="#f3f0ea" stroke-width="1" opacity="0.12"/>
+</svg>
